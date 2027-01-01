@@ -41,7 +41,7 @@ defmodule Ping.MixProject do
   defp deps do
     [
       # Plug helper functions: github.com/elixir-plug/plug
-      {:plug, "~> 1.20.2"},
+      {:plug, "~> 1.21.0"},
 
       # Testing Wildcard Route Handler in a Phoenix App:
       {:jason, "~> 1.4.1", only: [:dev, :test]},
